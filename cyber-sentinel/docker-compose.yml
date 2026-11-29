@@ -1,0 +1,9 @@
+# Optional free MySQL for the storage layer:  docker compose up -d
+# then:  export DATABASE_URL=mysql+pymysql://sentinel:sentinel@localhost:3306/sentinel
+services:
+  mysql:
+    image: mysql:8
+    environment: { MYSQL_DATABASE: sentinel, MYSQL_USER: sentinel, MYSQL_PASSWORD: sentinel, MYSQL_ROOT_PASSWORD: root }
+    ports: ["3306:3306"]
+    volumes: ["sentinel_db:/var/lib/mysql"]
+volumes: { sentinel_db: {} }

@@ -1,0 +1,47 @@
+# Python environments
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+
+# Node
+node_modules/
+dist/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Large datasets - review before uploading
+*.zip
+
+.secret_key
+*.key
+.env
+*.db
+*.sqlite3
+data/*.csv
+models/*/steps/*.csv
+output/*.csv
+models/*/test_predictions.csv
+.venv/
+
+# Intermediate training data
+models/*/steps/*.csv
+
+# Generated predictions
+output/*.csv
+models/*/test_predictions.csv
+
+# Local files and secrets
+.venv/
+.env
+.secret_key
+*.db
+*.sqlite3
